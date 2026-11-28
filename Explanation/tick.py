@@ -1,12 +1,10 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # tick()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Provide the scheduler's cooperative wait and emergency mission-abort check.
 # Uses hub, Button, Aborted, pwait and loop_ms from robot setup.
 # tick(10) checks the center button, then waits 10 ms.
 
-# Original default needed when defining tick() in this isolated file.
+# Default scheduler delay in milliseconds.
 loop_ms=5
 
 def tick(ms=loop_ms):

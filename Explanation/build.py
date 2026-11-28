@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # build()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Replay a mission definition to discover one new command per pass, then group by source line.
 # Uses script, seen, Probe and line_of().
 # build(run_1) returns a list of execution groups without executing recorded motor actions.

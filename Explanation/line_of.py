@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # line_of()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Recover the mission caller's line from a captured exception traceback.
 # Uses trace, StringIO and print_exception. May return None on unsupported firmware.
 # Matching line numbers let build() group commands written on one line.

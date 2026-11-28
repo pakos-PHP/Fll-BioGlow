@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # clamp()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Math helper: restrict a value to a minimum and maximum.
 # No robot hardware required.
 # clamp(15, 0, 10) returns 10.

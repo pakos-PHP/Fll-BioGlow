@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # reset()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Clear drive encoder/heading references and PID history before a run.
 # Uses halt, hub IMU, both drive motors and shared state.
 # The menu invokes reset() before executing a mission. It does not home attachments.

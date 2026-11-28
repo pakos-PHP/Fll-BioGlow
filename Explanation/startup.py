@@ -1,10 +1,8 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # Build missions, configure startup and clean up
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
-# The original startup is shown as comments to prevent hardware execution.
+# Startup builds mission plans and configures the hub.
 # The programs dictionary builds runs 0-7; the menu is entered only after startup checks.
-# Read robot_setup.py, mission_commands.py, build.py and menu.py first.
+# Startup uses robot setup, command wrappers, the mission builder and the menu.
 
 # programs={0:build(run_0),1:build(run_1),2:build(run_2),3:build(run_3),4:build(run_4),5:build(run_5),6:build(run_6),7:build(run_7)}
 #

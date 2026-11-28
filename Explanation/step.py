@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # step()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Advance a single generator and report whether it is still active.
 # Uses next() and StopIteration.
 # play() uses step(c) to discard generators that have finished.

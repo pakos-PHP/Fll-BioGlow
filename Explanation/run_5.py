@@ -1,11 +1,8 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # run_5()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Mission 5: exact original sequence with notes for each command.
 # Uses the public recording wrappers move(), turn(), tool(), wait() or calibrate(); see the corresponding explanation files.
 # Commands separated by newlines run sequentially; comma-separated commands on one line can overlap when source-line tracing works.
-# The physical field-model names are not specified in the original.
 
 def run_5():
     # Drive forward 260 mm; speed 100% of the configured limit (default), acceleration 30% of the configured limit (default).
@@ -34,7 +31,7 @@ def run_5():
     move(400)
     # Turn right 20 degrees; rate 30.385% of the configured limit (default), acceleration 25% of the configured limit (default).
     turn(20)
-    # Intended simultaneous commands (if source-line tracing works): Drive forward 175 mm; speed 20% of the configured limit, acceleration 50% of the configured limit; curve 2 degrees. Rotate attachment A 200 motor degrees clockwise; speed 50% of the configured limit, acceleration 50% of the configured limit. NOTE: preserved original -0,2 is two arguments (acceleration slider 0 and curve +2), not -0.2..
+    # Intended simultaneous commands (if source-line tracing works): Drive forward 175 mm; speed 20% of the configured limit, acceleration 50% of the configured limit; curve 2 degrees. Rotate attachment A 200 motor degrees clockwise; speed 50% of the configured limit, acceleration 50% of the configured limit. Python interprets -0,2 as acceleration slider 0 and curve +2 degrees, rather than the decimal -0.2..
     move(175, -0.6, -0,2), tool("A",200, 0, 0)
     # Rotate attachment A 200 motor degrees counterclockwise; speed 100% of the configured limit, acceleration 100% of the configured limit.
     tool("A",-200, 1, 1)

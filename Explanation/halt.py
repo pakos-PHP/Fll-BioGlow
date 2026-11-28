@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # halt()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Stop/hold the drive motors or coast all motors, and clear the recorded velocity.
 # Uses left, right, tools and shared vel.
 # halt() holds drive wheels; halt(False) stops all motors.

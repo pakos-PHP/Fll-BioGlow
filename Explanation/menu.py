@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # menu()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Show selected run, navigate with buttons, run the selected mission and handle cancellation.
 # Uses hub, Button, Color, programs, first_run, pwait, reset, play, halt, ready and Aborted.
 # Left/right choose a run; center starts it; center during cooperative execution requests an abort.

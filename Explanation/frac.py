@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # frac()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Translate a normalized -1..1 slider or absolute magnitude into physical units.
 # Uses min_frac and the built-in abs/min/max functions.
 # With min_frac=.03, frac(-.6, 545, 1) requests 109 mm/s.

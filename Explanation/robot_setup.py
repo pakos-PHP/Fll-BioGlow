@@ -1,17 +1,13 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # Hardware setup, configuration and shared state
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
-# This file shows the original initialization as comments so reading/running it does not initialize hardware.
+# Initialization sets up the hardware, constants and shared controller state.
 # Port B/D are drive motors; ports A/F are optional attachments.
 # Includes both internal exception classes and the recording buffer.
 
 # Fll-BioGlow | SmegoBots
-# Explained copy of afentiko.py. Only comments have been added.
-# All commands, settings and mission arguments are intentionally preserved.
+# Robot controller setup.
 # Distances: mm; heading and motor angles: degrees; waits: milliseconds.
 # Slider values -1..1 select a magnitude; values with abs(value)>1 use absolute units.
-# Physical mission model names are not specified in the original source.
 #
 # ===== IMPORTS AND OPTIONAL TRACEBACK SUPPORT =====
 # Import the SPIKE Prime hub interface (buttons, display, IMU, battery and speaker).

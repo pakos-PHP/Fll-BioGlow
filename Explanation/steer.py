@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # steer()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # One control-loop step: convert desired linear velocity and heading error into left/right motor speed setpoints.
 # Uses clock, clamp, PID state, motor speed limits, wheel geometry and both drive motors.
 # The move() and turn() generators call this repeatedly; it is not a complete movement on its own.

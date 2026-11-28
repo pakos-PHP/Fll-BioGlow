@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # tool()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Run a relative rotation on an optional attachment motor, with a blocking jam watchdog.
 # Uses tools, frac, clamp, halt, Stop, StopWatch, vel and together.
 # tool('A', 90) records a +90 motor-degree rotation; block=False allows the next group to proceed before completion.

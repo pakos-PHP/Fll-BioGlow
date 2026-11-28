@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # turn()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Change the cumulative target heading and steer until tolerance checks pass or timeout expires.
 # Uses frac, clamp, steer, halt, hub IMU, encoders and shared targets.
 # turn(90) requests a right turn; turn(-90) requests a left turn with the intended mounting.

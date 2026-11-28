@@ -1,10 +1,8 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # calibrate_now()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Physically test stationary heading noise, minimum motor speed and observed speed ceiling.
 # Uses halt, tick, clamp, reset, StopWatch, hub IMU and drive motors.
-# Run 0 invokes this routine. Use a clear area; results are volatile and do not change wheel geometry.
+# Run 0 invokes this routine. Results are volatile and do not change wheel geometry.
 
 def calibrate_now():
     # Allow calibration to change these three runtime settings.

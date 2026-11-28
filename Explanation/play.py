@@ -1,10 +1,8 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # play()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Run command groups in order and advance active generators cooperatively.
 # Uses step, tick and together; calls the recorded real functions.
-# Commands on one source line can overlap if traceback grouping works; do not group two drive commands.
+# Commands on one source line can overlap if traceback grouping works. Drive commands share the same motor outputs and PID state.
 
 def play(groups):
     # Expose whether the current group contains multiple commands.

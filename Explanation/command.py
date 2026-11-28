@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # command()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Wrap operations so a mission can be recorded without executing motors during startup.
 # Uses script, seen and Probe. The nested call() is part of this function.
 # move=command(move) replaces the public name with a recorder while preserving the original function in a closure.

@@ -1,11 +1,8 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # run_1()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Mission 1: exact original sequence with notes for each command.
 # Uses the public recording wrappers move(), turn(), tool(), wait() or calibrate(); see the corresponding explanation files.
 # Commands separated by newlines run sequentially; comma-separated commands on one line can overlap when source-line tracing works.
-# The physical field-model names are not specified in the original.
 
 def run_1():
     # Drive forward 420 mm; speed 55.045% of the configured limit, acceleration 30% of the configured limit (default).

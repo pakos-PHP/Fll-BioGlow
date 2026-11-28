@@ -1,7 +1,5 @@
 # Fll-BioGlow | SmegoBots | Explanation
 # move()
-# STUDY ONLY: extracted from afentiko.py; not a standalone robot program.
-# Keep using the original afentiko.py to run the real robot.
 # Drive a signed distance with gyro correction, acceleration and braking.
 # Uses frac, clamp, steer, halt, hub IMU, encoders, StopWatch and shared distance/heading state.
 # move(300) records a 300 mm forward drive; move(-100, -.6) records a 100 mm reverse drive at 20% speed.

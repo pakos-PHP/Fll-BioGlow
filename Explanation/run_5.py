@@ -47,3 +47,8 @@ def run_5():
     turn(45, 1, 1)
     # Drive backward 500 mm; speed 100% of the configured limit, acceleration 100% of the configured limit.
     move(-500, 1, 1)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_5() records a long competition route with multiple turns, forward and reverse travel, and
+# actions on both attachments A and F. The final commands turn the robot and drive it backward.

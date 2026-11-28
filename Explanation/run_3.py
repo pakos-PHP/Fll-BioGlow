@@ -21,3 +21,8 @@ def run_3():
     wait(20)
     # Drive backward 400 mm; speed 100% of the configured limit, acceleration 30% of the configured limit (default).
     move(-400,1)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_3() records a short approach followed by a turn grouped with attachment A rotation. It
+# then advances, operates A, makes a small reverse adjustment and returns backward.

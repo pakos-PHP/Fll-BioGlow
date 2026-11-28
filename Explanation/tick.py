@@ -12,3 +12,8 @@ def tick(ms=loop_ms):
     if Button.CENTER in hub.buttons.pressed():raise Aborted()
     # Wait using the underlying Pybricks function.
     pwait(ms)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# tick(ms) checks whether the center button is pressed and raises Aborted if it is. Otherwise it
+# waits for the requested number of milliseconds before returning control to the caller.

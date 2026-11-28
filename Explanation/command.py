@@ -21,3 +21,9 @@ def command(fn):
         raise Probe()
     # Return the recording wrapper.
     return call
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# command(fn) creates a wrapper that records the function and its arguments instead of executing
+# it immediately. Its nested call() skips previously recorded commands and raises Probe when
+# discovering a new command.

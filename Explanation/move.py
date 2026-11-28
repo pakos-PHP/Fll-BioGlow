@@ -47,3 +47,9 @@ def move(mm,speed=None,accel=None,curve=0,stop=True):
     owed_deg+=curve
     # Hold the drive wheels if the command requests a stop.
     if stop:halt()
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# move() drives the robot a signed distance in millimeters using wheel encoders, gyro heading
+# correction and speed ramping. It can follow a curved heading profile, hold the wheels at the
+# end, or continue into the next movement.

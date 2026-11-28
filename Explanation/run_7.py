@@ -19,3 +19,9 @@ def run_7():
     tool("A", 70)
     # Intended simultaneous commands (if source-line tracing works): Drive backward 300 mm; speed 100% of the configured limit (default), acceleration 30% of the configured limit (default). Rotate attachment A 100 motor degrees counterclockwise; speed 50% of the configured limit (default), acceleration 40% of the configured limit (default).
     move(-300), tool("A", -100)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_7() records a forward approach grouped with an attachment A rotation, another A action and
+# a short pause. It then reverses, makes a small heading adjustment and reverses again while
+# operating A.

@@ -21,3 +21,9 @@ def run_6():
     turn(-30, 100)
     # Intended simultaneous commands (if source-line tracing works): Drive backward 500 mm; speed 100% of the configured limit (default), acceleration 30% of the configured limit (default). Rotate attachment A 300 motor degrees clockwise; speed 50% of the configured limit (default), acceleration 40% of the configured limit (default).
     move(-500), tool("A", 300)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_6() records a forward approach while rotating attachment A, several short heading and
+# position adjustments, additional A rotations, and a backward movement grouped with the final
+# attachment action.

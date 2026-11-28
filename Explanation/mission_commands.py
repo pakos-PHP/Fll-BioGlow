@@ -14,3 +14,9 @@
 # Expose calibration as a recorded mission command.
 # calibrate=command(calibrate_now)
 #
+
+
+# ===== WHAT THIS FILE DOES =====
+# These assignments wrap move(), turn(), tool(), pause() and calibrate_now() as public mission
+# commands. The wrappers record operations and their arguments for later execution by the
+# mission scheduler.

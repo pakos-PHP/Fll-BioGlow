@@ -10,3 +10,8 @@
 # 8. run_0.py through run_7.py: all mission definitions.
 # All 25 original top-level functions are covered, including the nested call() wrapper.
 
+
+
+# ===== WHAT THIS FILE DOES =====
+# This file organizes the controller explanations into a reading sequence, from hardware setup
+# and basic helpers to PID movement, mission scheduling and the competition runs.

@@ -37,3 +37,9 @@ def build(fn):
     script=[]
     # Return the completed mission plan.
     return groups
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# build(fn) converts a mission definition into ordered groups of recorded commands. It
+# repeatedly discovers commands using Probe, and groups adjacent commands with the same known
+# source line so they can run together.

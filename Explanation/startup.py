@@ -43,3 +43,9 @@
     # Turn the hub status light off when the program exits.
 #     hub.light.off()
 #
+
+
+# ===== WHAT THIS FILE DOES =====
+# This section builds all mission plans, configures the hub and drive motors, waits for IMU
+# readiness, selects the battery status light and starts the menu. Its final cleanup stops the
+# motors and switches off the light.

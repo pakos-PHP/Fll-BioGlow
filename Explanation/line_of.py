@@ -24,3 +24,9 @@ def line_of(e):
     except Exception:pass
     # Return no line number if traceback extraction fails.
     return None
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# line_of(e) extracts the caller's source line from a recorded exception traceback when
+# supported. It returns None if extraction fails, which lets the builder fall back to separate
+# command groups.

@@ -15,3 +15,8 @@ def step(c):
     except StopIteration:
         # Tell the scheduler to remove the completed operation.
         return False
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# step(c) advances a generator by one iteration. It returns True if the generator yields and
+# False if it has finished, allowing the mission scheduler to remove completed operations.

@@ -43,3 +43,9 @@ def menu():
             except Aborted:halt(False)
             # Restore the startup battery-dependent menu light.
             hub.light.on(ready)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# menu() displays the selected run, handles left/right selection and starts the selected mission
+# with the center button. It resets the robot before each run, handles aborts and updates the
+# light and run selection.

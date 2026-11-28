@@ -29,3 +29,9 @@ def tool(name,angle,speed=None,accel=None,hold=True,block=True):
         elif t.time()>tool_stuck_ms:m.hold();break
         # Return control to the mission scheduler so other active commands and button checks can run.
         yield
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# tool() rotates a selected attachment motor by a relative angle with the configured speed and
+# acceleration. It can wait for completion or return immediately, and blocking operations
+# monitor progress to detect a stalled attachment.

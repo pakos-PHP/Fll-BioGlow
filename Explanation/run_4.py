@@ -51,3 +51,8 @@ def run_4():
     move(-23,1)
     # Drive forward 120 mm; speed 100% of the configured limit, acceleration 30% of the configured limit (default).
     move(120,1)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_4() records a multi-step route with forward and reverse movements, heading adjustments,
+# attachment A rotations and short pauses. The sequence ends with a forward movement.

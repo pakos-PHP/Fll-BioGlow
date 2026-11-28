@@ -67,3 +67,9 @@ def run_1():
     tool("A",90,1,1)
     # Drive backward 835 mm; speed 100% of the configured limit, acceleration 100% of the configured limit.
     move(-835,1,1)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_1() records the first competition route. It combines forward and reverse travel, turns,
+# attachment A and F actions and a short pause across three marked mission sections, then
+# reverses toward the starting area.

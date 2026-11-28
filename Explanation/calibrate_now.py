@@ -51,3 +51,9 @@ def calibrate_now():
     print("tol",tol,"min_dps",min_dps,"top",top)
     # Reset drive references before continuing.
     reset()
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# calibrate_now() measures gyro noise and tests the drive motors to adjust turn tolerance,
+# minimum motor speed and the maximum speed ceiling. It prints those settings and resets the
+# drive references.

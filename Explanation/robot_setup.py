@@ -145,3 +145,8 @@
 # Start counting commands from the beginning of the mission definition.
 # seen=0
 #
+
+
+# ===== WHAT THIS FILE DOES =====
+# This section initializes the hub, drive and attachment motors, and defines the robot geometry,
+# speed limits, PID settings, timing and shared controller state used by the functions.

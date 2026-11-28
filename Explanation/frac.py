@@ -11,3 +11,9 @@ def frac(x,limit,default):
     if abs(x)>1:return min(abs(x),limit)
     # Map -1..1 to 0..100%, with a minimum of 3%; the sign does not set direction.
     return limit*max(min_frac,(x+1)/2)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# frac(x, limit, default) translates a speed or acceleration setting into a positive physical
+# magnitude. It uses the default for None, maps -1 to 1 onto the configured limit with a minimum
+# fraction, and caps absolute values greater than 1.

@@ -7,3 +7,8 @@
 def run_0():
     # Measure gyro noise and motor speed limits; the robot will physically rotate.
     calibrate()
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_0() records the calibration command, which measures gyro variation and drive motor
+# performance to update the runtime control settings.

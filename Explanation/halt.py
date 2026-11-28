@@ -17,3 +17,8 @@ def halt(hold=True):
         for m in (left,right,tools["A"],tools["F"]):
             # Stop/coast any motor that exists.
             if m:m.stop()
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# halt(hold) clears the stored driving velocity. With hold=True it actively holds both drive
+# wheels; with hold=False it stops/coasts all connected drive and attachment motors.

@@ -39,3 +39,9 @@ def turn(deg,rate=None,accel=None):
     halt()
     # Synchronize the distance target with the current encoder position after turning.
     owed_mm=(left.angle()+right.angle())/2*mm_per_deg
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# turn() adds the requested angle to the cumulative heading target and uses gyro feedback, PID
+# correction and a controlled angular speed profile to turn the robot. It holds the drive wheels
+# when the tolerance checks pass or the timeout expires, then updates the distance reference.

@@ -15,3 +15,9 @@ def reset():
     left.reset_angle(0);right.reset_angle(0)
     # Clear cumulative distance, heading and PID history; attachment positions are not homed.
     owed_mm=owed_deg=integ=prev=0
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# reset() stops the motors, zeros the gyro heading and drive encoders, and clears the cumulative
+# distance and heading targets and PID history. It establishes a fresh drive reference for a
+# mission.

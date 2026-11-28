@@ -19,3 +19,8 @@ def run_2():
     move(-100,1, 1)
     # Intended simultaneous commands (if source-line tracing works): Drive backward 600 mm; speed 100% of the configured limit, acceleration 100% of the configured limit. Rotate attachment F 250 motor degrees clockwise; speed 100% of the configured limit, acceleration 100% of the configured limit.
     move(-600,1, 1), tool("F",250,1,1)
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# run_2() records a forward approach of 710 mm, several rotations of attachment F, and two
+# reverse moves. Its final reverse move is grouped with another attachment F rotation.

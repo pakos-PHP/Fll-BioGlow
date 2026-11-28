@@ -33,3 +33,9 @@ def steer(v,err,gains,lim=None,floor=0,ff=0):
     vel=v*s
     # Return the measured control interval to the caller.
     return dt
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# steer() calculates a PID correction from the heading error and elapsed time, combines it with
+# the requested linear speed, and sends bounded speed commands to the left and right motors. It
+# saves the controller state and returns the time interval.

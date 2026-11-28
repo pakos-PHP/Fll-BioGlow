@@ -31,3 +31,8 @@ def play(groups):
         finally:
             # Track whether several commands are currently being executed as a group.
             together=False
+
+
+# ===== WHAT THIS FUNCTION DOES =====
+# play(groups) executes the recorded mission groups in order. Within each group it advances the
+# active generators cooperatively until they finish, checking the abort button between passes.

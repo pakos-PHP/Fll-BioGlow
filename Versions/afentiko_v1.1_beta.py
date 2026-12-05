@@ -338,9 +338,7 @@ def run_1():
     wait(500)
     move(10,1)
     # end of third mission
-    move(-100,1,1)
-    tool("A",90,1,1)
-    move(-835,1,1)
+    move(-935,1,1), wait(2000), tool("A",90,1,1)
  
 def run_2():
     move(710,.5)
@@ -348,7 +346,7 @@ def run_2():
     tool("F",-100, 1, 1)
     tool("F",100, 1, 1)
     tool("F",-90)
-    move(-700,1, 1), wait(750), tool("F",250,1,1)
+    move(-700,1, 1), wait(1500), tool("F",250,1,1)
  
 def run_3():
     move(110,1)
